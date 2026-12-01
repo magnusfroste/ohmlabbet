@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Ohm-labbet – ställ in spänning och motstånd, åk 7–9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ström och spänning i elektriska kretsar för åk 7–9: ställ in spänningen eller motståndet så att amperemätaren visar rätt ström. Öva Ohms lag.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Ohm-labbet</h1>
+    <p class="starttext">En lampa, ett motstånd och ett batteri. Ändra spänningen eller motståndet och se hur amperemätaren rör sig – ställ in så att strömmen blir precis den som står i uppgiften. Rätt svar ger en stjärna. Fel svar kostar inget: prova igen.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 7–9, fysik. En runda tar ungefär fem minuter.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, fysik åk 7–9:</strong> ”Sambandet mellan elektricitet och magnetism samt mellan ström och spänning i elektriska kretsar. Hur kretsarna kan användas i elektrisk utrustning.” (FY.7-9.1.8)</p>
+      <p>Appen tränar Ohms lag, I = U / R, med en krets som svarar direkt: lampan lyser starkare när effekten U · I ökar, och amperemätarens nål följer strömmen. I nivå 1 är motståndet givet och eleven ställer in spänningen, i nivå 2 är spänningen given och eleven väljer motstånd, och i nivå 3 ligger två motstånd i serie så att eleven måste inse att motstånden adderas (R = R₁ + R₂) innan spänningen ställs in. Alla värden är valda så att rätt svar är exakt ett helt steg.</p>
+      <p>Fakta: Ohms lag och seriekoppling enligt läroböcker i fysik åk 7–9. Alla meningar skrivs och läses upp, så appen fungerar med ljudet avstängt. Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn.</p>
+    </div>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">Nivå 1</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <p id="fragText" aria-live="polite"></p>
+  <div id="scen"><canvas id="duk" aria-label="En elektrisk krets med batteri, lampa, motstånd och amperemätare"></canvas></div>
+  <p id="svarText" aria-live="polite"></p>
+  <div id="kontroller">
+    <div class="rad" id="radU">
+      <span class="radnamn">Spänning</span>
+      <button id="uMinus" class="steg" type="button" aria-label="Minska spänningen">−</button>
+      <span id="uVal" class="varde">6,0 V</span>
+      <button id="uPlus" class="steg" type="button" aria-label="Öka spänningen">+</button>
+    </div>
+    <div class="rad" id="radR">
+      <span class="radnamn">Motstånd</span>
+      <button id="rMinus" class="steg" type="button" aria-label="Mindre motstånd">−</button>
+      <span id="rVal" class="varde">10 Ω</span>
+      <button id="rPlus" class="steg" type="button" aria-label="Större motstånd">+</button>
+    </div>
+  </div>
+  <div id="nastarad">
+    <button id="kolla" type="button">Kolla</button>
+    <button id="nasta" type="button" hidden>Nästa</button>
+  </div>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <div id="rutaSiffra"></div>
+    <button id="rutaKnapp" type="button" aria-label="Nästa nivå">↻</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
