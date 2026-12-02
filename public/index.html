@@ -2,6 +2,8 @@
 <html lang="sv">
 <head>
 <meta charset="utf-8">
+<meta name="skolappar:version" content="2">
+<meta name="skolappar:updated" content="2026-12-02">
 <title>Ohm-labbet – ställ in spänning och motstånd, åk 7–9</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Ström och spänning i elektriska kretsar för åk 7–9: ställ in spänningen eller motståndet så att amperemätaren visar rätt ström. Öva Ohms lag.">
@@ -14,7 +16,6 @@
 <body>
 <div id="startskarm">
   <div class="startinre">
-    <div id="startkotte" aria-hidden="true"></div>
     <h1>Ohm-labbet</h1>
     <p class="starttext">En lampa, ett motstånd och ett batteri. Ändra spänningen eller motståndet och se hur amperemätaren rör sig – ställ in så att strömmen blir precis den som står i uppgiften. Rätt svar ger en stjärna. Fel svar kostar inget: prova igen.</p>
     <button id="spela" class="play" type="button">Spela</button>
@@ -25,6 +26,7 @@
       <p>Appen tränar Ohms lag, I = U / R, med en krets som svarar direkt: lampan lyser starkare när effekten U · I ökar, och amperemätarens nål följer strömmen. I nivå 1 är motståndet givet och eleven ställer in spänningen, i nivå 2 är spänningen given och eleven väljer motstånd, och i nivå 3 ligger två motstånd i serie så att eleven måste inse att motstånden adderas (R = R₁ + R₂) innan spänningen ställs in. Alla värden är valda så att rätt svar är exakt ett helt steg.</p>
       <p>Fakta: Ohms lag och seriekoppling enligt läroböcker i fysik åk 7–9. Alla meningar skrivs och läses upp, så appen fungerar med ljudet avstängt. Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn.</p>
     </div>
+    <p class="version">Version 2 · uppdaterad 2026-12-02</p>
   </div>
 </div>
 
@@ -61,7 +63,6 @@
 
 <div id="ruta" hidden>
   <div class="ruteinre">
-    <div id="rutaKotte" aria-hidden="true"></div>
     <p id="rutaText"></p>
     <div id="rutaSiffra"></div>
     <button id="rutaKnapp" type="button" aria-label="Nästa nivå">↻</button>
