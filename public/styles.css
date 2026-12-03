@@ -37,6 +37,8 @@ body { display: flex; flex-direction: column; height: 100dvh; }
   justify-content: center;
   padding: 16px 18px calc(18px + env(safe-area-inset-bottom));
 }
+/* a long start text on a phone starts at the top: keep Skolappar's Kotten corner (80 × 80 px) free */
+@media (max-width: 600px) { #startskarm { padding-top: 84px; } }
 .startinre { max-width: 680px; width: 100%; margin: auto; text-align: center; }
 h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: .2px; }
 .starttext { font-size: 1.06rem; line-height: 1.45; margin: 0 0 12px; }
